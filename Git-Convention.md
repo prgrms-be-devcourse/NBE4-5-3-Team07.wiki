@@ -41,7 +41,7 @@ feat: | :sparkles: | 신기능 추가
 fix: | :bug: | 버그 수정
 docs: | :books: | 문서 업데이트
 style: | :lipstick: | 코드 포맷팅/코스메틱 변경
-refactor: | :recycle: | 코드 리팩토링
+refact: | :recycle: | 코드 리팩토링
 test: | :white_check_mark: | 테스트 코드 추가
 chore: | :wrench: | 빌드/설정 변경
 
